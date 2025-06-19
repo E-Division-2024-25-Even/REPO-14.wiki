@@ -1,0 +1,3 @@
+Problem Statement: Design of an Electronic Flower involves creating a realistic, interactive, and energy-efficient artificial flower that mimics natural movement and lighting (objective), using lightweight and flexible materials, low-power LED lighting, and durable components (constraints), while incorporating motors for petal motion, microcontroller-based LED control, and sensors for touch or sound interaction (functions).
+![Screenshot 2025-06-18 201343](https://github.com/user-attachments/assets/c7d93755-cc70-463a-8dc2-73da39f561bc)
+![Screenshot 2025-06-18 201357](https://github.com/user-attachments/assets/2c79c18f-7718-4a31-a870-4f247a7b6246)
